@@ -1,0 +1,24 @@
+:root {
+  /* Retro Palette */
+  --bg-color: #2c2c54;
+  --bg-dark: #1e1e3f;
+  --primary: #ff0055;
+  --secondary: #00e0ff;
+  --accent: #ffee00;
+  --text-main: #ffffff;
+  --text-muted: #a0a0c0;
+  
+  --success: #00ff7f;
+  --error: #ff3333;
+  --border-color: #ffffff;
+
+  /* Pixel Spacing */
+  --pixel-size: 4px;
+  --radius: 0px; 
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  image-rendering: pixelated;
+}
